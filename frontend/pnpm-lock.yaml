@@ -242,40 +242,40 @@ importers:
         version: 2.0.6
       rete-area-3d-plugin:
         specifier: ^2.0.5
-        version: 2.0.5(rete-area-plugin@2.1.5(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)(three@0.187.0)
+        version: 2.0.5(rete-area-plugin@2.3.2(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)(three@0.187.0)
       rete-area-plugin:
         specifier: ^2.1.5
-        version: 2.1.5(rete@2.0.6)
+        version: 2.3.2(rete@2.0.6)
       rete-auto-arrange-plugin:
         specifier: ^2.0.2
-        version: 2.0.2(elkjs@0.12.1)(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)(web-worker@1.5.0)
+        version: 2.0.2(elkjs@0.12.1)(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)(web-worker@1.5.0)
       rete-connection-path-plugin:
         specifier: ^2.0.4
-        version: 2.0.4(d3-shape@3.2.1)(rete-area-plugin@2.1.5(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)
+        version: 2.0.4(d3-shape@3.2.1)(rete-area-plugin@2.3.2(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)
       rete-connection-plugin:
         specifier: ^2.0.5
-        version: 2.0.5(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+        version: 2.0.5(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
       rete-context-menu-plugin:
         specifier: ^2.0.6
-        version: 2.0.6(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+        version: 2.0.6(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
       rete-engine:
         specifier: ^2.1.1
         version: 2.1.1(rete@2.0.6)
       rete-history-plugin:
         specifier: ^2.1.1
-        version: 2.1.1(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+        version: 2.1.1(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
       rete-minimap-plugin:
         specifier: ^2.0.3
-        version: 2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+        version: 2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
       rete-react-plugin:
         specifier: ^2.1.0
-        version: 2.1.2(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(rete-area-plugin@2.1.5(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)(styled-components@5.3.11(@babel/core@7.29.7(supports-color@5.5.0))(react-dom@19.2.6(react@19.2.6))(react-is@16.13.1)(react@19.2.6))
+        version: 2.1.2(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(rete-area-plugin@2.3.2(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)(styled-components@5.3.11(@babel/core@7.29.7(supports-color@5.5.0))(react-dom@19.2.6(react@19.2.6))(react-is@16.13.1)(react@19.2.6))
       rete-render-utils:
         specifier: ^2.0.3
-        version: 2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+        version: 2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
       rete-scopes-plugin:
         specifier: ^2.1.1
-        version: 2.1.1(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+        version: 2.1.1(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
       styled-components:
         specifier: ^5.3.11
         version: 5.3.11(@babel/core@7.29.7(supports-color@5.5.0))(react-dom@19.2.6(react@19.2.6))(react-is@16.13.1)(react@19.2.6)
@@ -1383,8 +1383,8 @@ packages:
       rete-render-utils: ^2.0.0
       three: '>= 0.152.2 < 0.157.0'
 
-  rete-area-plugin@2.1.5:
-    resolution: {integrity: sha512-iquEvwkQlcsO4cmgM3Z37TG0AWaE536dfA+lCJAze5YJzVx4RBaViUCqdB4dUA/utSytpBCkiDC4D3ztM9akGQ==}
+  rete-area-plugin@2.3.2:
+    resolution: {integrity: sha512-s7OrCz6xNwVl8EaJ7tXnJVQD9nbd+JAnf82qx/UDweRV86Q1qj2+nT8XkD5m1gSnvSZQqTlMptSiWUrouTEO+w==}
     peerDependencies:
       rete: ^2.0.0
 
@@ -2863,86 +2863,86 @@ snapshots:
       unified: 11.0.5
       vfile: 6.0.3
 
-  rete-area-3d-plugin@2.0.5(rete-area-plugin@2.1.5(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)(three@0.187.0):
+  rete-area-3d-plugin@2.0.5(rete-area-plugin@2.3.2(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)(three@0.187.0):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
-      rete-render-utils: 2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
+      rete-render-utils: 2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
       three: 0.187.0
 
-  rete-area-plugin@2.1.5(rete@2.0.6):
+  rete-area-plugin@2.3.2(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
 
-  rete-auto-arrange-plugin@2.0.2(elkjs@0.12.1)(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)(web-worker@1.5.0):
+  rete-auto-arrange-plugin@2.0.2(elkjs@0.12.1)(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)(web-worker@1.5.0):
     dependencies:
       '@babel/runtime': 7.29.2
       elkjs: 0.12.1
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
       web-worker: 1.5.0
 
-  rete-connection-path-plugin@2.0.4(d3-shape@3.2.1)(rete-area-plugin@2.1.5(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6))(rete@2.0.6):
+  rete-connection-path-plugin@2.0.4(d3-shape@3.2.1)(rete-area-plugin@2.3.2(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6))(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       d3-shape: 3.2.1
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
-      rete-render-utils: 2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
+      rete-render-utils: 2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
 
-  rete-connection-plugin@2.0.5(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6):
+  rete-connection-plugin@2.0.5(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
 
-  rete-context-menu-plugin@2.0.6(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6):
+  rete-context-menu-plugin@2.0.6(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
 
   rete-engine@2.1.1(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
 
-  rete-history-plugin@2.1.1(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6):
+  rete-history-plugin@2.1.1(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
 
-  rete-minimap-plugin@2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6):
+  rete-minimap-plugin@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
 
-  rete-react-plugin@2.1.2(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(rete-area-plugin@2.1.5(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)(styled-components@5.3.11(@babel/core@7.29.7(supports-color@5.5.0))(react-dom@19.2.6(react@19.2.6))(react-is@16.13.1)(react@19.2.6)):
+  rete-react-plugin@2.1.2(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(rete-area-plugin@2.3.2(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)(styled-components@5.3.11(@babel/core@7.29.7(supports-color@5.5.0))(react-dom@19.2.6(react@19.2.6))(react-is@16.13.1)(react@19.2.6)):
     dependencies:
       '@babel/runtime': 7.29.2
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
-      rete-render-utils: 2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
+      rete-render-utils: 2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)
       styled-components: 5.3.11(@babel/core@7.29.7(supports-color@5.5.0))(react-dom@19.2.6(react@19.2.6))(react-is@16.13.1)(react@19.2.6)
       usehooks-ts: 3.1.1(react@19.2.6)
 
-  rete-render-utils@2.0.3(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6):
+  rete-render-utils@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
 
-  rete-scopes-plugin@2.1.1(rete-area-plugin@2.1.5(rete@2.0.6))(rete@2.0.6):
+  rete-scopes-plugin@2.1.1(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6):
     dependencies:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
-      rete-area-plugin: 2.1.5(rete@2.0.6)
+      rete-area-plugin: 2.3.2(rete@2.0.6)
 
   rete@2.0.6:
     dependencies:
