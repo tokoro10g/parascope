@@ -199,7 +199,7 @@ importers:
         version: 2.1.0(echarts@6.1.0)
       elkjs:
         specifier: ^0.12.0
-        version: 0.12.1
+        version: 0.12.2
       js-cookie:
         specifier: ^3.0.7
         version: 3.0.8
@@ -250,7 +250,7 @@ importers:
         version: 2.3.2(rete@2.0.6)
       rete-auto-arrange-plugin:
         specifier: ^2.0.2
-        version: 2.0.2(elkjs@0.12.1)(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)(web-worker@1.5.0)
+        version: 2.0.2(elkjs@0.12.2)(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)(web-worker@1.5.0)
       rete-connection-path-plugin:
         specifier: ^2.0.4
         version: 2.0.4(d3-shape@3.2.1)(rete-area-plugin@2.3.2(rete@2.0.6))(rete-render-utils@2.0.3(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6))(rete@2.0.6)
@@ -904,8 +904,8 @@ packages:
   electron-to-chromium@1.5.459:
     resolution: {integrity: sha512-4SC9HHSFjO/liAhifpdOL5hG9b4BP7/5G3y3UPZVO8trlAXr1CaUEEJL0gWK3kOcYcZrOA5rkwG45Gra/lTIgg==}
 
-  elkjs@0.12.1:
-    resolution: {integrity: sha512-IhMYKHE4S2vtx0QrhBP3lYOIKDeIiJXBrdq9MGYkuB8ZHqhrBnHNfSUndjXFewrX1CPK8chwq+2NA0K0hliYuw==}
+  elkjs@0.12.2:
+    resolution: {integrity: sha512-YC42gyUwsOeKWB/EVTr1abEnNhDEoz+qeLshCBufNW0qrJPcxk+/s1lih4Sbke4BOgjficJGvJ2D9jL/QTC/ew==}
 
   entities@9.0.0:
     resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==}
@@ -2207,7 +2207,7 @@ snapshots:
 
   electron-to-chromium@1.5.459: {}
 
-  elkjs@0.12.1: {}
+  elkjs@0.12.2: {}
 
   entities@9.0.0: {}
 
@@ -2884,10 +2884,10 @@ snapshots:
       '@babel/runtime': 7.29.2
       rete: 2.0.6
 
-  rete-auto-arrange-plugin@2.0.2(elkjs@0.12.1)(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)(web-worker@1.5.0):
+  rete-auto-arrange-plugin@2.0.2(elkjs@0.12.2)(rete-area-plugin@2.3.2(rete@2.0.6))(rete@2.0.6)(web-worker@1.5.0):
     dependencies:
       '@babel/runtime': 7.29.2
-      elkjs: 0.12.1
+      elkjs: 0.12.2
       rete: 2.0.6
       rete-area-plugin: 2.3.2(rete@2.0.6)
       web-worker: 1.5.0
